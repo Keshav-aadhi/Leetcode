@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1514-path-with-maximum-probability](https://github.com/Keshav-aadhi/Leetcode/tree/master/1514-path-with-maximum-probability) |
 | [1773-count-items-matching-a-rule](https://github.com/Keshav-aadhi/Leetcode/tree/master/1773-count-items-matching-a-rule) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/Keshav-aadhi/Leetcode/tree/master/1822-sign-of-the-product-of-an-array) |
+| [1901-find-a-peak-element-ii](https://github.com/Keshav-aadhi/Leetcode/tree/master/1901-find-a-peak-element-ii) |
 ## Two Pointers
 |  |
 | ------- |
@@ -99,11 +100,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/Keshav-aadhi/Leetcode/tree/master/0035-search-insert-position) |
+| [1901-find-a-peak-element-ii](https://github.com/Keshav-aadhi/Leetcode/tree/master/1901-find-a-peak-element-ii) |
 ## Matrix
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/Keshav-aadhi/Leetcode/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Keshav-aadhi/Leetcode/tree/master/0054-spiral-matrix) |
+| [1901-find-a-peak-element-ii](https://github.com/Keshav-aadhi/Leetcode/tree/master/1901-find-a-peak-element-ii) |
 ## Backtracking
 |  |
 | ------- |
