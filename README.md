@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/Keshav-aadhi/Leetcode/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/Keshav-aadhi/Leetcode/tree/master/0035-search-insert-position) |
 | [0048-rotate-image](https://github.com/Keshav-aadhi/Leetcode/tree/master/0048-rotate-image) |
+| [0049-group-anagrams](https://github.com/Keshav-aadhi/Leetcode/tree/master/0049-group-anagrams) |
 | [0054-spiral-matrix](https://github.com/Keshav-aadhi/Leetcode/tree/master/0054-spiral-matrix) |
 | [0078-subsets](https://github.com/Keshav-aadhi/Leetcode/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/Keshav-aadhi/Leetcode/tree/master/0088-merge-sorted-array) |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0012-integer-to-roman](https://github.com/Keshav-aadhi/Leetcode/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/Keshav-aadhi/Leetcode/tree/master/0013-roman-to-integer) |
+| [0049-group-anagrams](https://github.com/Keshav-aadhi/Leetcode/tree/master/0049-group-anagrams) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Keshav-aadhi/Leetcode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## String
 |  |
@@ -68,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/Keshav-aadhi/Leetcode/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/Keshav-aadhi/Leetcode/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Keshav-aadhi/Leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0049-group-anagrams](https://github.com/Keshav-aadhi/Leetcode/tree/master/0049-group-anagrams) |
 | [0071-simplify-path](https://github.com/Keshav-aadhi/Leetcode/tree/master/0071-simplify-path) |
 | [1447-simplified-fractions](https://github.com/Keshav-aadhi/Leetcode/tree/master/1447-simplified-fractions) |
 | [1773-count-items-matching-a-rule](https://github.com/Keshav-aadhi/Leetcode/tree/master/1773-count-items-matching-a-rule) |
@@ -126,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0018-4sum](https://github.com/Keshav-aadhi/Leetcode/tree/master/0018-4sum) |
+| [0049-group-anagrams](https://github.com/Keshav-aadhi/Leetcode/tree/master/0049-group-anagrams) |
 | [0088-merge-sorted-array](https://github.com/Keshav-aadhi/Leetcode/tree/master/0088-merge-sorted-array) |
 ## Divide and Conquer
 |  |
