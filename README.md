@@ -246,4 +246,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Keshav-aadhi/Leetcode/tree/master/0347-top-k-frequent-elements) |
+## Database
+|  |
+| ------- |
+| [0197-rising-temperature](https://github.com/Keshav-aadhi/Leetcode/tree/master/0197-rising-temperature) |
 <!---LeetCode Topics End-->
