@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0029-divide-two-integers](https://github.com/Keshav-aadhi/Leetcode/tree/master/0029-divide-two-integers) |
 | [0048-rotate-image](https://github.com/Keshav-aadhi/Leetcode/tree/master/0048-rotate-image) |
 | [0070-climbing-stairs](https://github.com/Keshav-aadhi/Leetcode/tree/master/0070-climbing-stairs) |
+| [0781-rabbits-in-forest](https://github.com/Keshav-aadhi/Leetcode/tree/master/0781-rabbits-in-forest) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Keshav-aadhi/Leetcode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Keshav-aadhi/Leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1447-simplified-fractions](https://github.com/Keshav-aadhi/Leetcode/tree/master/1447-simplified-fractions) |
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0120-triangle](https://github.com/Keshav-aadhi/Leetcode/tree/master/0120-triangle) |
 | [0200-number-of-islands](https://github.com/Keshav-aadhi/Leetcode/tree/master/0200-number-of-islands) |
 | [0347-top-k-frequent-elements](https://github.com/Keshav-aadhi/Leetcode/tree/master/0347-top-k-frequent-elements) |
+| [0781-rabbits-in-forest](https://github.com/Keshav-aadhi/Leetcode/tree/master/0781-rabbits-in-forest) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Keshav-aadhi/Leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/Keshav-aadhi/Leetcode/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1514-path-with-maximum-probability](https://github.com/Keshav-aadhi/Leetcode/tree/master/1514-path-with-maximum-probability) |
@@ -57,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Keshav-aadhi/Leetcode/tree/master/0011-container-with-most-water) |
+| [0781-rabbits-in-forest](https://github.com/Keshav-aadhi/Leetcode/tree/master/0781-rabbits-in-forest) |
 ## Hash Table
 |  |
 | ------- |
@@ -64,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/Keshav-aadhi/Leetcode/tree/master/0013-roman-to-integer) |
 | [0049-group-anagrams](https://github.com/Keshav-aadhi/Leetcode/tree/master/0049-group-anagrams) |
 | [0347-top-k-frequent-elements](https://github.com/Keshav-aadhi/Leetcode/tree/master/0347-top-k-frequent-elements) |
+| [0781-rabbits-in-forest](https://github.com/Keshav-aadhi/Leetcode/tree/master/0781-rabbits-in-forest) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Keshav-aadhi/Leetcode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## String
 |  |
